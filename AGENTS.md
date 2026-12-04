@@ -155,3 +155,17 @@ Read the matching doc before changing code in that area; code review enforces th
 - No continuously repainting animations; they peg the GPU on high-refresh displays.
 - Security matters, but do not over-index on dev-mode or maintainer-only features. Read [SECURITY.md](SECURITY.md) before auditing or triaging reports.
 - If a rule here fights the task in front of you, say so loudly and get a human sign-off before breaking it.
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in beads (`bd`), a local tracker in `.beads/`; nothing is filed to GitHub. See `.agents/skills/t3-agent-config/SKILL.md`.
+
+### Triage labels
+
+Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `.agents/skills/t3-agent-config/SKILL.md`.
+
+### Domain docs
+
+Single-context: `docs/internals/00_glossary.md`, ADRs created lazily under `docs/adr/`. See `.agents/skills/t3-agent-config/SKILL.md`.
