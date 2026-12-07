@@ -6,7 +6,7 @@ Parity definition (project owner): "cover all use cases where t3 touches git; it
 
 Repo state: /home/smaximov/src/t3code at HEAD 8f423e7566 (= upstream pingdotgg/t3code main 9e6c499661, 2026-12-07, plus two fork-only doc commits). All citations path:line at this HEAD.
 
-Status: registry/checkpoint-seam findings COMPLETE; parity table revised after review — see `t3-vcs-seam-review.md` (findings verified against HEAD 694661d03f, 2026-12-07).
+Status: registry/checkpoint-seam findings COMPLETE; parity table revised after review — see `t3-vcs-seam-review.md` (findings verified against upstream `694661d03f` and re-synced to upstream `e462b035b2` on 2026-12-07; the four cited files the 20 newer upstream commits touch — `storageCleanup.ts`, `TaskFolders.ts`, `VcsStatusBroadcaster.ts`, `en.json` — were spot-checked for line drift, none found).
 
 ## 0. Drift since the scout
 
